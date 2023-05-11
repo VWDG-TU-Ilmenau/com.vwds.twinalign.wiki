@@ -1,8 +1,9 @@
-# Getting Started and Installation
+# Installing Azure Spatial Anchors
 Twin Align uses Microsoft's Azure Spatial Anchors. Therefore, before you start we would suggest you take a look at the documentation for setting up Azure Spatial Anchors with Unity [here](https://learn.microsoft.com/en-us/azure/spatial-anchors/quickstarts/get-started-unity-android?tabs=azure-portal).
 
 Note: Twin Align requires Azure Spatial Anchors and it is important to set it up _before_ installing the Twin Align package.
 
+# Installing Twin Align
 Once you have set up your Unity project with Azure Spatial Anchors it is now time to install Twin Align.
 Open the Package Manager from Unity and add a new package with a github link and use the below link
 
